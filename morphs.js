@@ -1,6 +1,8 @@
 // ダブルホモ接合：2種類の劣性形質がそれぞれ2コピーになった個体を判定。
 // 一部の著名な組み合わせには定着した通称を表示。
 const DOUBLE_HOMO_NAMES={
+ 'アザンティック|モンスーン':'アザンティックモンスーン',
+ 'TSKアザンティック|モンスーン':'TSKアザンティックモンスーン',
  'アザンティック|アルビノ':'スノー',
  'アルビノ|パイド':'アルビノパイド',
  'クラウン|パイド':'クラウンパイド',
@@ -87,6 +89,8 @@ const USER_NAMED_COMBO_PHOTOS={
 };
 // 提供写真：2種類の劣性遺伝子がともに2コピーの場合のみ適用。
 const USER_DOUBLE_HOMO_PHOTOS=[
+ {genes:['アザンティック','モンスーン'],file:'axanthic_monsoon.jpeg',name:'アザンティックモンスーン'},
+ {genes:['TSKアザンティック','モンスーン'],file:'tsk_axanthic_monsoon.webp',name:'TSKアザンティックモンスーン'},
  {genes:['ラベンダーアルビノ','パイド'],file:'dreamsicle.jpeg',name:'ドリームシクル'},
  {genes:['アルビノ','パイド'],file:'albino_pied.jpeg',name:'アルビノパイド'},
  {genes:['アザンティック','パイド'],file:'axanthic_pied.jpeg',name:'アザンティックパイド'},
